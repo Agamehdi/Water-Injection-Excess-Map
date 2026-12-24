@@ -4,7 +4,3 @@ numpy>=1.26
 plotly>=5.20
 scipy>=1.11
 openpyxl>=3.1
-geopandas>=0.14
-shapely>=2.0
-pyproj>=3.6
-fiona>=1.9
