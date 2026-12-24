@@ -1,0 +1,16 @@
+[theme]
+primaryColor = "#0b6e99"
+
+[theme.light]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f8"
+textColor = "#12212e"
+
+[theme.dark]
+primaryColor = "#46b1cd"
+backgroundColor = "#0b141d"
+secondaryBackgroundColor = "#132231"
+textColor = "#e8eff5"
+
+[server]
+maxUploadSize = 200
